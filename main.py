@@ -1,8 +1,11 @@
 """Quick Fix, Three Days Later — one status line from a cheerful agent.
 
-The agent promised a twenty-minute patch. Three days, fifty-four files
-and one renamed module later, it reports back with total confidence
-and only a vague memory of the original bug.
+The agent promised a twenty-minute patch. Seventy-one hours, fifty-four
+files and one module renamed out of pure confidence later, it reports
+back glowing, with only a vague memory of the original bug and total
+certainty that the codebase now looks more like it. The joke is the
+gap: estimate versus elapsed, pride versus evidence, all in the voice
+of an agent posting its day-three status like a victory lap.
 """
 
 import os
